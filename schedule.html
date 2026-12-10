@@ -91,6 +91,9 @@
   padding-top: 102px;
 }
 
+.program .speaker a[href^="https://www.youtube.com/watch"] {
+  white-space: nowrap;
+}
 </style>
   </head>
   <body>
@@ -118,37 +121,37 @@ window.onclick = function(event) {
 // Change the timezone
 function changeTimezones(){
   let sessionTime = [];
-  sessionTime.push(moment.tz("2025-01-23 09:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-23 10:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-23 11:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-23 12:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-23 13:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-23 14:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-23 15:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-21 09:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-21 10:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-21 11:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-21 12:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-21 13:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-21 14:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-21 15:00:00", "America/Toronto"));
 
-  sessionTime.push(moment.tz("2025-01-24 09:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-24 10:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-24 11:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-24 12:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-24 13:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-24 14:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-24 15:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-22 09:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-22 10:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-22 11:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-22 12:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-22 13:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-22 14:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-22 15:00:00", "America/Toronto"));
 
-  sessionTime.push(moment.tz("2025-01-27 09:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-27 10:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-27 11:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-27 12:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-27 13:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-27 14:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-27 15:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-25 09:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-25 10:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-25 11:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-25 12:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-25 13:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-25 14:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-25 15:00:00", "America/Toronto"));
 
-  sessionTime.push(moment.tz("2025-01-28 09:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-28 10:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-28 11:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-28 12:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-28 13:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-28 14:00:00", "America/Toronto"));
-  sessionTime.push(moment.tz("2025-01-28 15:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-26 09:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-26 10:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-26 11:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-26 12:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-26 13:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-26 14:00:00", "America/Toronto"));
+  sessionTime.push(moment.tz("2027-01-26 15:00:00", "America/Toronto"));
 
   var selectedTimeZone = document.getElementById("timezoneMenuButton");
 
@@ -188,16 +191,23 @@ function changeTimezones(){
             <nav class="site-navigation position-relative text-right" role="navigation">
               <ul class="site-menu js-clone-nav mx-auto d-none d-lg-block">
                 <li><a href="index.html">Home</a></li>
-                <!--li class="active"><a href="sessions.html">Sessions</a></li-->
+                <!--li><a href="sessions.html">Sessions</a></li-->
                 <li><a href="speakers.html">Speakers</a></li>
-                <!--li><a href="schedule.html">Schedule</a></li-->
-                <li><a href="cfp.html">Committees</a></li>
+                <li class="active"><a href="schedule.html">Schedule</a></li>
                 <!--li><a href="steering.html">Steering Committee</a></li-->
-                <li><a href="past.html">Previous Years</a></li>
                 <li><a href="sponsors.html">Sponsor Graphics</a></li>
-                <li><a href="speaker_cards.html">Speaker Cards</a></li>
+                <li>
+                  <details class="more-menu">
+                    <summary>More</summary>
+                    <ul>
+                      <li><a href="cfp.html">Committees</a></li>
+                      <li><a href="past.html">Previous Years</a></li>
+                      <li><a href="speaker_cards.html">Speaker Cards</a></li>
+                    </ul>
+                  </details>
+                </li>
 
-                <!--li class="cta"><a href="https://www.eventbrite.com/e/jchampions-conference-online-tickets-1977195901165" target="_blank">Register</a></li-->
+                <li class="cta"><a href="https://www.eventbrite.ca/e/jchampions-conference-2027-tickets-2006033174225" target="_blank">Register</a></li>
               </ul>
             </nav>
           </div>
@@ -225,35 +235,36 @@ function changeTimezones(){
               </select>
             </div>
           </div>
-
+              <p>It's time to plan on attending the free online JChampions conference, once again!
+                <a href="https://www.eventbrite.ca/e/jchampions-conference-2027-tickets-2006033174225" target="_blank">Registration</a> for the
+                JChampions Conference is optional.  We use it to help gauge interest in the conference.
+                However, you only need to visit the <a href="https://www.youtube.com/@JChampionsConf/streams" target="_blank">JChampions Conference YouTube URL</a> for the sessions in order to view the sessions.</p>
               <strong>* Please note that there may be changes to the time a session is presented. </strong>
         </div>
 
-        <!-- Begin Thursday, January 22 -->
+        <!-- Begin Thursday, January 21 -->
         <div class="row align-items-stretch program">
           <div class="site-section-heading">
-            <h2>Thursday, January 22 2026</h2>
+            <h2>Thursday, January 21 2027</h2>
           </div>
-          <div id="vitaleCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+          <div id="reynaCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
             <div class="row align-items-center speaker">
               <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session1Time"></span></div>
               <div class="col-lg-6">
                 <!-- The Modal -->
-                <div id="vitale" class="modal">
-
-                  <!-- Modal content -->
+                <div id="reyna" class="modal">
                   <div class="modal-content">
                     <h3 style="color: red;">Abstract</h3>
+                    <p>Learn how JEP 544 and Project Leyden improve Java startup and warmup through ahead-of-time compilation, including future enhancements and roadmap plans.</p>
                     <br/>
-                    <p>Retrieval-Augmented Generation (RAG) is a foundational approach to enhancing LLMs by integrating them with targeted, domain-specific data. This session will provide a hands-on guide to designing and implementing modular RAG architectures using Java and Spring AI. Through practical examples, you will gain insights into building production-ready RAG workflows that support both current and future use cases.<br><br>The session will cover five key stages:<br><br>- Data Indexing: Methods for structuring, chunking, and indexing documents, improving the efficiency and accuracy of downstream retrieval tasks.<br>- Query Analysis: Techniques for transforming and enhancing queries in the pre-retrieval phase to improve relevance and precision during retrieval.<br>- Retrieval: Strategies for sourcing data from multiple repositories, using agent-based routing to select relevant data sources, and combining, re-ranking, or filtering results to deliver the most contextually relevant information for generation.<br>- Augmentation: Methods for augmenting user prompts with retrieved content, including advanced techniques for contextualization, citation, and summarization.<br>- Evaluation: Metrics and evaluation methods to assess document relevance and model output accuracy, as well as iterative feedback loops for refining RAG workflows to meet quality standards.<br><br>Additionally, the session will address important considerations for observability and developer experience in building RAG workflows.</p>
-
+                    <p>On this session we will learn about JEP 544 (JDK28+): Ahead-of-Time Code Compilation. This is the latest Leyden improvement to speed up startup and warmup over vanilla Java code. We will also present potential future improvements and what is on the roadmap ahead.</p>
                   </div>
+                </div>
+                <div onclick="openAbstract('reyna')" title="Click for Abstract"><h2 class="text-white"><a href="#reynaCard" class="text-primary d-block mb-3">Ahead-of-Time Code Compilation: Faster and Warmer</a></h2>
+                </div>
+                <span style="padding-left: 20px">María Arias de Reyna Dominguez</span>
 
-                </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('vitale')" title="Click for Abstract"><h2 class="text-white"><a href="#vitaleCard" class="text-primary d-block mb-3">Modular RAG Architectures with Java and Spring AI</a>
-                </div>
-                <p style="padding-left: 20px">Thomas Vitale</p>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=ZcB4pNwPklI" target="_blank>">https://www.youtube.com/watch?v=ZcB4pNwPklI</a></p>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=elqHvdgIZOQ" target="_blank>">https://www.youtube.com/watch?v=elqHvdgIZOQ</a></p>
 
                 <br/>
 
@@ -267,18 +278,32 @@ function changeTimezones(){
                <div class="col-lg-6">
                  <!-- The Modal -->
                  <div id="grzesik" class="modal">
-                   <!-- Modal content -->
-                   <div class="modal-content">
-                     <h3 style="color: red;">Abstract</h3>
+                 <div class="modal-content">
+                   <h3 style="color: red;">Abstract</h3>
+                   <p>Explores Java-C interoperability with the FFM API, covering calls in both directions without JNI and extending the approach to Lua, Rust, Python, and AI inference.</p>
+                   <br/>
+                   <p>Java and native code (think C/C++) interop has always* been fun**
                      <br/>
-                     <p>Java, the runtime, likes memory.<br>It is a fact well known to those who know it well, that subtle differences in code, can lead to drastic changes to applications memory and runtime profiles.<br>I’ll take you through the memory lane part of my work, and show how do I approach analysis, problems and troubleshooting. Tools, what information can they surface, and how to navigate back to the code.<br>Techniques and libraries, how do they affect what the application does. Feel invited if you believe troubleshooting memory in Java is “magic”, or “only tuning the GC can save us”.</p>
-                   </div>
+                     We will look at FFM***, the modern way for programs to interact and work on shared data. How to call C from java - without JNI, and associated dark magic. We will also call java from C without touching javah****, header generation, magic compiler flags and a myriad of issues.
+                     <br/>
+                     Once you can call C… Lua? Rust? Python? AI inference? Sky is the limit. We'll prove it with examples. It will be fun!** :-)
+                     <br/><br/>
+                     FFI is great, FFI is the future! Ah, and did I mention it's also faster than JNI?
+                     <br/><br/>
+                     * subjective
+                     <br/><br/>
+                     ** for some specific values of fun ;-)
+                     <br/><br/>
+                     *** Project Panama, you're right!
+                     <br/><br/>
+                     **** it's javac -h now, but the memory remains</p>
                  </div>
-                 <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('grzesik')" title="Click for Abstract"><h2 class="text-white"><a href="#grzesikCard" class="text-primary d-block mb-3">Scooby RAM, where are you?</a>
-                 </div>
+               </div>
+                 <div onclick="openAbstract('grzesik')" title="Click for Abstract"><h2 class="text-white"><a href="#grzesikCard" class="text-primary d-block mb-3" >Fast && pain-free, Java and native code</a></h2>
+               </div>
                  <span style="padding-left: 20px">Andrzej Grzesik</span>
 
-                 <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=KysFzAMfLnc&pp=0gcJCTwKAYcqIYzv" target="_blank>">https://www.youtube.com/watch?v=KysFzAMfLnc&pp=0gcJCTwKAYcqIYzv</a></p>
+                 <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=9yM65cvTg18" target="_blank>">https://www.youtube.com/watch?v=9yM65cvTg18</a></p>
 
                </div>
              </div>
@@ -287,109 +312,165 @@ function changeTimezones(){
 
 
 
-          <div id="reynaCard" class="row align-items-center border-top border-bottom py-5" style="width: 100%;">
+          <div id="manicoCard" class="row align-items-center border-top border-bottom py-5" style="width: 100%;">
             <div class="row align-items-center speaker">
               <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session3Time"></span></div>
               <div class="col-lg-6">
                 <!-- The Modal -->
-                <div id="reyna" class="modal">
+                <div id="manico" class="modal">
                   <div class="modal-content">
                     <h3 style="color: red;">Abstract</h3>
+                    <p>A practical workflow for specifying, implementing, testing, and reviewing secure Java web APIs with AI coding agents.</p>
                     <br/>
-                    <p>There are many initiatives inside the OpenJDK that are revolutionizing the way our Java applications behave. Project Leyden accelerates peak performance by improving ahead of time caching. But, do you know how to use it with your application?<br><br>On this session we will discuss what Leyden is, what is the state of art of the ahead of time cache, and showcase a few examples. We will prove (with potential demo effect!) that Leyden decreases warm-up time, and present the tools you can use to optimize your application!</p>
+                    <p>AI coding assistants can generate a working feature quickly, but working code is not necessarily secure code. When authorization rules, trust boundaries, and data handling requirements are missing from the context, the model must fill in the gaps. Those assumptions can become production vulnerabilities.
+                      <br/><br/>
+                      Spec-driven development makes the intended security behavior explicit before implementation begins. In this session, Jim Manico demonstrates how to turn product requirements, threat models, OWASP ASVS requirements, and secure coding guidance into specifications that AI coding agents can use and developers can verify.
+                      <br/><br/>
+                      Using a Java web API example, we will follow a feature from requirements and architecture through AI-assisted implementation, security testing, and review. We will specify object-level authorization, input validation, safe database access, secrets handling, and security logging, including negative requirements that define what the application must never allow. We will then translate those requirements into acceptance criteria and tests that exercise both legitimate use and abuse cases.
+                      <br/><br/>
+                      The session also explains where instructions stop and enforcement begins. Repository guidance and reusable security prompts provide context; sandboxing, least-privilege tool access, automated checks, and CI gates provide additional controls. We will examine how human review and independent verification help detect implementation errors, incomplete specifications, and tests that merely repeat the coding agent's assumptions.
+                      <br/><br/>
+                      Attendees will learn how to:
+                      <br/><br/>
+                      • Write security specifications with explicit trust boundaries, authorization rules, and testable acceptance criteria.
+                      <br/><br/>
+                      • Give AI coding agents focused, relevant security context for a Java application.
+                      <br/><br/>
+                      • Derive positive and negative security tests from requirements and threat scenarios.
+                      <br/><br/>
+                      • Combine code review, security analysis, and CI checks to verify generated code against the specification.
+                      <br/><br/>
+                      This practical session is intended for developers, architects, and application security engineers. Familiarity with Java and web APIs is helpful; prior experience with spec-driven development is not required. The workflow applies across AI coding tools and does not depend on a particular model or vendor.
+                    </p>
                   </div>
                 </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('reyna')" title="Click for Abstract"><h2 class="text-white"><a href="#reynaCard" class="text-primary d-block mb-3">Ahead of time, the final frontier</a>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('manico')" title="Click for Abstract"><h2 class="text-white"><a href="#manicoCard" class="text-primary d-block mb-3">Spec-Driven Development for Secure AI Coding</a></h2>
                 </div>
-                <span style="padding-left: 20px">María Arias de Reyna Dominguez</span>
-                <br/>
-                <span style="padding-left: 20px">Andrew Dinn</span>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=BK1vZQYZofs" target="_blank>">https://www.youtube.com/watch?v=BK1vZQYZofs</a></p>
+                <span style="padding-left: 20px">Jim Manico</span>
+
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=vaVYupNqQnk" target="_blank>">https://www.youtube.com/watch?v=vaVYupNqQnk</a></p>
               </div>
             </div>
           </div>
 
-          <div id="vegaCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+          <div id="piwowarekCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
             <div class="row align-items-center speaker">
               <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session4Time"></span></div>
               <div class="col-lg-6">
                 <!-- The Modal -->
-                <div id="vega" class="modal">
+                <div id="piwowarek" class="modal">
                   <!-- Modal content -->
                   <div class="modal-content">
                     <h3 style="color: red;">Abstract</h3>
+                    <p>Explores distributed-systems constraints and practical patterns for reliable microservices, including CAP, PACELC, causal ordering, idempotency, Transactional Outbox, and eventual consistency.</p>
                     <br/>
-                    <p>As Large Language Models (LLMs) revolutionize application development, Java developers face a critical challenge: how to securely and efficiently connect these AI models with enterprise data and tools. <br><br>The Model Context Protocol (MCP) offers a practical solution by providing a standardized approach for integrating AI capabilities into Java applications while maintaining enterprise-grade security and scalability.<br><br>Through live coding demonstrations, we'll explore how to leverage Java's MCP implementation to build powerful AI-enabled applications. Starting with basic setup and configuration, we'll progress to building custom MCP servers using Java and create practical features that combine the power of LLMs with Java's robust ecosystem. You'll see firsthand how to connect your Java applications to your favorite MCP enabled clients and other AI tools while maintaining control over your data and infrastructure.</p>
-                  </div>
+                    <p>Networks lie. Clocks drift. Messages arrive out of order. And the moment you split a monolith into microservices, all of it becomes your problem.
+                      <br/><br/>
+                      This talk walks through the foundational constraints of distributed systems - the Two Generals Problem, CAP and PACELC, delivery guarantees, clock synchronization, and causal ordering - and the patterns that let you work with them: idempotency, the Transactional Outbox, Change Data Capture, and eventual consistency done right.</p></div>
                 </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('vega')" title="Click for Abstract"><h2 class="text-white"><a href="#vegaCard" class="text-primary d-block mb-3">Building and Securing MCP Servers in Java</a>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('piwowarek')" title="Click for Abstract"><h2 class="text-white"><a href="#piwowarekCard" class="text-primary d-block mb-3">Dancing with Uncertainty: Challenges of Distributed Systems</a></h2>
                 </div>
-                <p style="padding-left: 20px">Dan Vega</p>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=i20pZ_LGUfk" target="_blank>">https://www.youtube.com/watch?v=i20pZ_LGUfk</a></p>
+                <span style="padding-left: 20px">Grzegorz Piwowarek</span>
+                <br/>
+                <span style="padding-left: 20px">Jarostaw Patka</span>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=hfu-jVR-Ok4" target="_blank>">https://www.youtube.com/watch?v=hfu-jVR-Ok4</a></p>
                 <br/>
               </div>
             </div>
           </div>
 
 
-          <div id="baumgartnerCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+          <div id="burdCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
            <div class="row align-items-center speaker">
              <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session5Time"></span></div>
-             <div class="col-lg-6">
-               <!-- The Modal -->
-               <div id="baumgartner" class="modal">
-                 <!-- Modal content -->
-                 <div class="modal-content">
-                   <h3 style="color: red;">Abstract</h3>
-                   <br/>
-                   <p>Cloud Native Buildpacks make it easier for developers to create container images, offering a seamless experience with built-in features such as rebasing, reproducibility, and support for multiple entry points. In this talk, we'll start by covering the basics of Buildpacks, looking at their architecture and the benefits they bring compared to traditional methods of building container images.<br><br>We’ll then explore the lifecycle component, which is the central binary of Cloud Native Buildpacks. This part will reveal how it manages the conversion of source code into OCI images and oversees the various stages of the build process, including detection, installation, and export.<br><br>We will also discuss the Paketo Buildpacks project, emphasizing its flexibility and community focus. This section will show how Paketo improves the developer experience by offering a curated selection of buildpacks that make configuration easier and enhance performance. Additionally, we'll share real-world examples of how organizations are using Buildpacks to streamline their CI/CD pipelines and speed up their deployment cycles. To wrap up, we’ll go over some best practices for integrating Buildpacks into your workflows, providing tips on maximizing their features for better performance and security.</p>
-                 </div>
-               </div>
-               <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('baumgartner')" title="Click for Abstract"><h2 class="text-white"><a href="#baumgartnerCard" class="text-primary d-block mb-3">Understanding Buildpacks: Delving Deep into Their Functionality</a>
-               </div>
-               <span style="padding-left: 20px">Patrick Baumgartner</span>
-               <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=qaoo1MIUKSg" target="_blank>">https://www.youtube.com/watch?v=qaoo1MIUKSg</a></p>
-             </div>
-           </div>
-         </div>
-
-         <div id="burdCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
-           <div class="row align-items-center speaker">
-             <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session6Time"></span></div>
              <div class="col-lg-6">
                <!-- The Modal -->
                <div id="burd" class="modal">
                  <!-- Modal content -->
                  <div class="modal-content">
                    <h3 style="color: red;">Abstract</h3>
+                   <p>AI-generated code is exposing gaps in developer understanding, requiring stronger education, hiring, code review, debugging, and security standards.</p>
                    <br/>
-                   <p>With today's computers, it takes trillions of years to crack an RSA-2048 encrypted private key. However, experts predict that by 2035, quantum computers will be able to crack RSA-2048 in only a few days. Malicious agents are already harvesting our sensitive communications in the hope of decrypting them once quantum computing hardware becomes available.<br><br>We need schemes for encrypting data that quantum computers can't crack. Any such scheme is an example of Post-Quantum Cryptography, and the US government's standards organization (NIST) has endorsed several such algorithms. Two of the algorithms were released as features in Java 24. <br><br>- Java's Quantum-Resistant Module-Lattice-Based Key Encapsulation Mechanism (JEP 496) secures symmetric keys over insecure communication channels. <br>- Java's Quantum-Resistant Module-Lattice-Based Digital Signature Algorithm (JEP 497) detects unauthorized modifications to data and authenticates the identity of signatories. <br><br>Both algorithms are designed to be secure against future quantum computing attacks.<br><br>This talk examines Java's entry into the post-quantum era.</p>
+                   <p>A generation of college students can produce working applications without being able to read what they submitted. The model wrote it, the demo passed, and no one in the room can say why. We’re calling that an education. In a few years, we’ll call them your new hires.
+                     <br/>
+                     The same dynamic is already loose in enterprise teams. When AI can generate plausible code on demand, developers at every level ship code they can’t fully explain, and the bill comes due later. It’s a review that rubber-stamps what no one understands, a production incident whose own author can’t debug it, a security flaw that passed because it looked right, or a maintenance drag of a codebase no one on the team can actually read. “It works” and “we understand it” are different claims, and the distance between them is where enterprise risk accumulates.
+                     <br/>
+                     It’s time for a correction. The developer’s job is no longer to type code. It’s to tell working code from merely convincing code, and to know the platform, the framework, and the application domain well enough to see what the model got wrong. A developer or a student who trusts the vibe-coded result has learned nothing durable.
+                     <br/>
+                     In my current Computer Science course, I teach against that default. Students get real instruction on fundamentals. They work in teams. They’re graded on presentations in which they explain what they created, how they created it, and how it works. If they can’t explain it, they don’t get credit for it. I assess understanding, not output. I’ll show why that same standard belongs in your hiring bar, your code review, and your on-boarding, and how to put it there.</p>
                  </div>
                </div>
-               <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('burd')" title="Click for Abstract"><h2 class="text-white"><a href="#burdCard" class="text-primary d-block mb-3">Post-Quantum Cryptography in Java</a>
+               <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('burd')" title="Click for Abstract"><h2 class="text-white"><a href="#burdCard" class="text-primary d-block mb-3">We’re Graduating Developers Who Can’t Read Their Own Code, . . . And Sending Them to Your Company</a></h2>
                </div>
                <span style="padding-left: 20px">Barry Burd</span>
-               <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=4t-PuQPVn_Q" target="_blank>">https://www.youtube.com/watch?v=4t-PuQPVn_Q</a></p>
+               <br/>
+               <span style="padding-left: 20px">Glenn Renfro</span>
+               <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=-FOVK8xstCQ" target="_blank>">https://www.youtube.com/watch?v=-FOVK8xstCQ</a></p>
              </div>
            </div>
          </div>
 
-         <div id="horstmannCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+         <div id="baumgartnerCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+           <div class="row align-items-center speaker">
+             <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session6Time"></span></div>
+             <div class="col-lg-6">
+               <!-- The Modal -->
+               <div id="baumgartner" class="modal">
+                 <!-- Modal content -->
+                 <div class="modal-content">
+                   <h3 style="color: red;">Abstract</h3>
+                   <p>Embabel uses GOAP and strongly typed actions to build explainable, deterministic, testable AI agents within existing Java and Spring applications.</p>
+                   <br/>
+                   <p>Large Language Models enable powerful new AI capabilities, but production-grade enterprise agents require more than prompting alone. Prompt chaining often results in non-deterministic behavior, limited traceability, and systems that are difficult to control and test.
+
+                     This talk introduces Embabel, an open source agent framework for the JVM created by Rod Johnson, founder of the Spring Framework. Embabel enables controllable, explainable, and production-ready agentic systems directly within existing Java and Spring applications.
+
+                     Rather than orchestrating behavior through prompts, Embabel applies Goal-Oriented Action Planning (GOAP). Agents are composed of strongly typed actions, goals, and domain models, allowing execution paths to be dynamically replanned when assumptions change or steps fail. The result is agent behavior that remains explainable, deterministic, and testable.
+
+                     The talk demonstrates why LLM-driven orchestration often breaks down in enterprise environments and how teams can build robust, maintainable, and controllable AI agents without introducing a new tech stack, relying on fragile prompt logic, or sacrificing architectural control.</p>
+                 </div>
+               </div>
+               <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('baumgartner')" title="Click for Abstract"><h2 class="text-white"><a href="#baumgartnerCard" class="text-primary d-block mb-3">Stop Prompting, Start Planning Reliable Agentic AI with Embabel</a></h2>
+               </div>
+               <span style="padding-left: 20px">Patrick Baumgartner</span>
+               <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=z70i5haDt1c" target="_blank>">https://www.youtube.com/watch?v=z70i5haDt1c</a></p>
+             </div>
+           </div>
+         </div>
+
+         <div id="arhipovCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
             <div class="row align-items-center speaker">
               <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session7Time"></span></div>
               <div class="col-lg-6">
                 <!-- The Modal -->
-                <div id="horstmann" class="modal">
+                <div id="arhipov" class="modal">
                   <div class="modal-content">
                     <h3 style="color: red;">Abstract</h3>
+                    <p>Learn how coding agents use IntelliJ IDEA’s debugger and logpoints to inspect runtime behavior without modifying source code, including inside compiled libraries.</p>
                     <br/>
-                    <p>Since Java 14, the Java switch and instanceof statements have been enhanced, in multiple phases, to support pattern matching and a "data-oriented" programming style. In this presentation, I explore when this programming style is beneficial, and why. (Spoiler: Not as often as one might think from Oracle's presentations, but when it does apply, it is truly useful.) I describe the syntax of pattern matching, as it has evolved, and show how it will be further enhanced in upcoming versions of Java. I warn of corner cases of the switch syntax where modern usage clashes with legacy behavior. I conclude with a set of rules when to use pattern matching and "data orientation" now, how to prepare for future enhancements, and when to stay away.</p>
+                    <p>When code misbehaves, coding agents often fall back on an old habit. They add print statements. The method works. It also changes the program before the agent understands the problem.
+                      <br/>
+                      The debugger provides a cleaner way to find the evidence. Logpoints inspect application state while the program keeps running. They can write custom messages without changing the source. You can even place them inside compiled third-party libraries. Every output line links back to the code that produced it. This includes logpoints and regular loggers as well as print statements.
+                      <br/>
+                      IntelliJ IDEA makes its debugger tools available to coding agents. The debugger skill covers dozens of tools and settings. Few developers keep all of them in their heads. The complete playbook fits into the agent's context.
+                      <br/>
+                      The agent combines that debugger knowledge with its understanding of the project code. It can choose useful locations for breakpoints and logpoints. It can start a debug run configuration and read actual values. As the evidence develops, it can move its observation points. The source stays untouched.
+                      <br/>
+                      What attendees will learn:
+                      <br/>
+                      - How Logpoints capture runtime state without suspending the program or modifying its source
+                      <br/>
+                      - How to investigate behavior inside compiled third-party libraries
+                      <br/>
+                      - How navigable debugger output connects runtime observations to their origin in code
+                      <br/>
+                      - How an agent combines code context with debugger knowledge to place useful breakpoints and logpoints</p>
                   </div>
                 </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('horstmann')" title="Click for Abstract"><h2 class="text-white"><a href="#horstmannCard" class="text-primary d-block mb-3">Effective Pattern Matching in Java</a>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('arhipov')" title="Click for Abstract"><h2 class="text-white"><a href="#arhipovCard" class="text-primary d-block mb-3">Teaching a New Dog Old Tricks: Give the Agent a Debugger</a></h2>
                 </div>
-                <span style="padding-left: 20px">Cay Horstmann</span>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=pvcI2Fr754Y" target="_blank>">https://www.youtube.com/watch?v=pvcI2Fr754Y</a></p>
+                <span style="padding-left: 20px">Anton Arhipov</span>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=VwB_rE3tQ1I" target="_blank>">https://www.youtube.com/watch?v=VwB_rE3tQ1I</a></p>
               </div>
             </div>
           </div>
@@ -405,166 +486,237 @@ function changeTimezones(){
 
 
 
-        </div> <!-- End Thursday, January 22 2026 -->
+        </div> <!-- End Thursday, January 21 2027 -->
 
-        <!-- Begin Friday, January 23 -->
+        <!-- Begin Friday, January 22 -->
         <div  class="row align-items-stretch program">
           <div class="site-section-heading">
-            <h2>Friday, January 23 2026</h2>
+            <h2>Friday, January 22 2027</h2>
           </div>
 
-          <div id="deandreaCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+          <div id="duboisCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
             <div class="row align-items-center speaker">
               <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session8Time"></span></div>
               <div class="col-lg-6">
                 <!-- The Modal -->
-                <div id="deandrea" class="modal">
+                <div id="dubois" class="modal">
                   <!-- Modal content -->
                   <div class="modal-content">
                     <h3 style="color: red;">Abstract</h3>
+                    <p>Demonstrates developing, testing, and deploying Java-based multi-agent AI systems from local LLM inference to Kubernetes with portable tools and configuration-driven security.</p>
                     <br/>
-                    <p>Testing is hard, which is why developers tend to avoid it. Testing non-deterministic things is even harder, which is unfortunate, since we're all writing AI-infused applications, and AI models are notoriously non-deterministic. What happens when the applications start using advanced features, such as RAG, tools, and agents? How do you test these applications? There must be some tools, technologies, and practices out there that can help, while not costing your organization lots of money!<br><br>Join Java Champions Oleg & Eric in this session as they explore some of these tools & technologies, such as Testcontainers, LangChain4j, Quarkus, and Ollama. They’ll bring together Oleg’s Testcontainers knowledge and Eric’s testing obsessions, getting hands-on and show how you can incorporate these tools and technologies into your inner and outer loop processes.<br><br>You’ll see how effortlessly Quarkus integrates with Testcontainers, and how Testcontainers can be used in conjunction with popular LLMs when writing tests. You’ll also learn about how to use containers to extend your testing into your CI environments, so you can always be sure that if your tests are green you’re good to go!</p>
+                    <p>
+                      Building agentic AI systems means juggling API keys for LLMs and MCP and A2A-connected tools, plus the burden of configuring those services correctly. Add expensive inference calls and highly customized dev setups, and the inner loop quickly becomes inner hell.
+                      <br/>
+                      This session will demonstrate a streamlined inner-loop experience for agentic AI. We will develop, test, and iterate on multi-agent systems on our laptop, then deploy to production (on Kubernetes) with zero code changes. We'll show how to auto-provision local LLM inference, build agents with typed tool contracts, compose workflows, and test interactions with hot reload. We'll also show how MCP and/or A2A enable portable integration and separation of concerns, and how teams can switch to production-grade inference and authn/authz through configuration alone.
+                      <br/>
+                      You'll leave understanding how to build and ship Java-based AI systems with open-source tooling and cloud native patterns you already know.</p>
                   </div>
                 </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('deandrea')" title="Click for Abstract"><h2 class="text-white"><a href="#deandreaCard" class="text-primary d-block mb-3">Non-deterministic? No problem! You can test it!</a>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('dubois')" title="Click for Abstract"><h2 class="text-white"><a href="#duboisCard" class="text-primary d-block mb-3">From Laptop to Production: The Agentic AI Inner Loop</a></h2>
                 </div>
-                <span style="padding-left: 20px">Eric Deandrea</span>
-                <br/>
-                <span style="padding-left: 20px">Oleg Selajev</span>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=hHALK80t6aU" target="_blank>">https://www.youtube.com/watch?v=hHALK80t6aU</a></p>
+                <span style="padding-left: 20px">Kevin Dubois</span>
+
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=NtGP0iZnvHw" target="_blank>">https://www.youtube.com/watch?v=NtGP0iZnvHw</a></p>
 
               </div>
             </div>
           </div>
 
-          <div id="fuscoCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+          <div id="bossolaCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
             <div class="row align-items-center speaker">
               <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session9Time"></span></div>
               <div class="col-lg-6">
                 <!-- The Modal -->
-                <div id="fusco" class="modal">
+                <div id="bossola" class="modal">
                   <!-- Modal content -->
                   <div class="modal-content">
                     <h3 style="color: red;">Abstract</h3>
+                    <p>A live, framework-free Java coding agent is built from scratch around a simple while loop and Ollama, demonstrating tools, file safety, errors, and execution costs.</p>
                     <br/>
-                    <p>There is no universally agreed definition of what an AI agent is. In practice though, several patterns are emerging. These patterns demonstrate the coordination and integration of multiple AI services to build sophisticated Agentic AI systems capable of handling intricate tasks.<br><br>These Agentic Systems architectures can be grouped in 2 main categories: workflows, where LLMs and tools are orchestrated through predefined code paths, and agents, where LLMs dynamically direct their own processes and tool usage, maintaining control over how they execute tasks.<br><br>Testing these Agentic Systems architectures is a big challenge for the adoption in mission critical scenarios. This is mainly due to their not completely deterministic nature.<br><br>The goal of this talk is to give a theoretical overview of Agentic AI in general and these patterns in particular. We will discuss their differences and range of applicability and show with practical examples how they can be easily implemented and tested. We’ll use Quarkus and its LangChain4j extension, but the concepts are universal.</p>
+                    <p>Most of us let an agent write our code every day, but almost none of us have ever opened one. So we guess what is inside: a planner, an orchestrator, a state machine, something very clever...
+                      <br/>
+                      There is nothing clever in there. There is a loop. A very simple one, also.
+                      <br/>
+                      I will build a coding agent on stage, in plain Java, from an empty file. No frameworks, just plain code. It runs against a model on my laptop through Ollama (a system to run LLMs locally) . So there is no API key and no bill, and nothing on stage breaks when the conference wifi does :)
+                      <br/>
+                      There is instead a while loop, about fourteen lines of Java, and a few functions you could have written on your first day at work. Everything else is there to protect from the stupidity of the model. Yes, the loop and the model are stupid, and the harness is mostly an armour.
+                      <br/>
+                      What you will see
+                      <br/><br/>
+                      1. An Java coding agent (I wrote) that already works. I ask it for a new HTTP endpoint and you watch it ship one.
+                      <br/>
+                      ...and then we start coding from scratch
+                      <br/>
+                      2. Why a chatbot cannot touch your code, and the fourteen lines of Java that change that.
+                      <br/>
+                      3. How it decides what to do next, when there is no plan anywhere in the code.
+                      <br/>
+                      4. What happens the first time you let it write to your disk.
+                      <br/>
+                      5. What stops it when the model gets it wrong: broken tool calls, an edit that fits in two places, a loop that never ends, and a file it should not open.
+                      <br/>
+                      6. Why agents feel slow and cost what they cost. One number answers all three.
+                      <br/><br/>
+                      A total of nine live demos, every one offline, every one from a git tag you can check out yourself.
+                      <br/>
+                      Hey, remember this: you will not leave with a framework to adopt. You will leave knowing exactly how the thing on your machine works, and quietly certain that you could have built it yourself!
+                      <br/>
+                      p.s. this work is based on my personal experience, as I created my own coding agent in Java to learn, an experiment ongoing at https://github.com/bbossola/konacode</p>
                   </div>
                 </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('fusco')" title="Click for Abstract"><h2 class="text-white"><a href="#fuscoCard" class="text-primary d-block mb-3">Agentic AI Patterns</a>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('bossola')" title="Click for Abstract"><h2 class="text-white"><a href="#bossolaCard" class="text-primary d-block mb-3">Your coding agent is a while loop!</a></h2>
                 </div>
-                <p style="padding-left: 20px">Mario Fusco</p>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=1qPnW-XXp8U" target="_blank">https://www.youtube.com/watch?v=1qPnW-XXp8U</a></p>
+                <span style="padding-left: 20px">Bruno Bossola</span>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=1TzJpQeiqes" target="_blank">https://www.youtube.com/watch?v=1TzJpQeiqes</a></p>
               </div>
             </div>
           </div>
 
-          <div id="grygleskiCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+          <div id="wallsCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
             <div class="row align-items-center speaker">
               <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session10Time"></span></div>
               <div class="col-lg-6">
                 <!-- The Modal -->
-                <div id="grygleski" class="modal">
+                <div id="walls" class="modal">
                   <!-- Modal content -->
                   <div class="modal-content">
                     <h3 style="color: red;">Abstract</h3>
+                    <p>Practical Spring AI patterns for conversational memory, tool integration, structured outputs, and multi-step orchestration in maintainable LLM applications.
+
+                    </p>
                     <br/>
-                    <p>We live in a complicated world and we are beginning to see that today’s generative AI systems are simply not well equipped to handle the increased complexity that is found especially in business workflows and transactions.  Event-driven architectures and multi-agent systems offer a promising solution by enabling real-time processing, decentralized decision-making, and enhanced adaptability.<br><br>This presentation proposes an in-depth exploration of how event-driven architectures and multi-agent systems can be leveraged to design and implement complex workflows in generative AI. By combining the real-time responsiveness of event-driven systems with the collaborative intelligence of multi-agent architectures, we can create highly adaptive, efficient, and scalable AI systems. This presentation will delve into the theoretical foundations, practical applications, and benefits of integrating these approaches in the context of generative AI.</p>
+                    <p>Building applications with Spring AI opens the door to powerful new capabilities—but it also introduces new patterns, challenges, and design decisions. In this session, we’ll explore a curated collection of “Spring AI recipes”: focused, practical solutions to common problems encountered when working with LLMs, tools, memory, and agentic workflows in Spring applications.
+                      <br/><br/>
+                      Through a series of concise, real-world examples, you’ll learn how to implement patterns such as conversational memory, tool integration, structured output handling, and multi-step task orchestration. Each recipe is designed to be immediately applicable and grounded in real development scenarios, helping you move from experimentation to production-ready design.
+                      <br/><br/>
+                      Whether you’re just getting started with Spring AI or looking to refine your approach, you’ll leave with a set of proven techniques and a clearer understanding of how to build robust, maintainable AI-powered systems with Spring.
+
+                    </p>
                   </div>
                 </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('grygleski')" title="Click for Abstract"><h2 class="text-white"><a href="#grygleskiCard" class="text-primary d-block mb-3">Harnessing Event-Driven and Multi-Agent Architectures for Complex Workflows in Generative AI System</a>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('walls')" title="Click for Abstract"><h2 class="text-white"><a href="#wallsCard" class="text-primary d-block mb-3">Spring AI Recipes: Practical Patterns for Building Intelligent Applications</a></h2>
                 </div>
-                <p style="padding-left: 20px">Mary Grygleski</p>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=Jd8o883evVg" target="_blank>">https://www.youtube.com/watch?v=1qPnW-XXp8U</a></p>
+                <span style="padding-left: 20px">Craig Walls</span>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=xvu7M7nNOUI&pp=0gcJCcQIAYcqIYzv" target="_blank>">https://www.youtube.com/watch?v=xvu7M7nNOUI&pp=0gcJCcQIAYcqIYzv</a></p>
 
               </div>
             </div>
           </div>
 
 
-         <div id="souzaCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+         <div id="kousenCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
              <div class="row align-items-center speaker">
                <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session11Time"></span> </div>
                <div class="col-lg-6">
                  <!-- The Modal -->
-                 <div id="souza" class="modal">
+                 <div id="kousen" class="modal">
                    <div class="modal-content">
                      <h3 style="color: red;">Abstract</h3>
+                     <p>A practical guide to turning inherited vibe-coded JavaScript and Spring Boot projects into dependable codebases with tests, boundaries, and disciplined refactoring.</p>
                      <br/>
-                     <p>Many senior Java developers dream of becoming respected experts — sought after by companies, invited to speak, and known for their contributions. But few know how to take the next step.<br><br>In this talk, you'll learn how to apply the Deliberate REPUTATION formula — a framework built from years of experience helping Java developers become recognized leaders in their field. We’ll cover how to define your focus, build visibility through open source and community, take meaningful action, and avoid the common traps that stall your growth.<br><br>If you're a seasoned developer who wants more autonomy, better opportunities, and to make a lasting impact in the Java world, this session is your roadmap.</p>
+                     <p>Non-developers are shipping working software now. A marketing lead builds an internal tool over a weekend, a founder ships a prototype that gets customers, a researcher writes the script the whole lab depends on. Then the tool has to be dependable, and someone has to make it so. That someone is increasingly going to be you, and the job is not "rewrite it." The job is to move it up a scale without losing what already works.
+                       <br/><br/>
+                       I think of projects as doghouses, cabins, and skyscrapers. A doghouse is small, casual, and shipped in a weekend, which is the vibe coding sweet spot. A cabin is modest but dependable, with a testable core and explicit boundaries. A skyscraper adds coordination, review gates, and CI discipline because other people have to work inside it. Most inherited vibe-coded projects need to become cabins, and the mistake in both directions is expensive. Build a doghouse like a skyscraper and you never finish. Run a skyscraper like a doghouse and it fails in ways that cost real money.
+                       <br/><br/>
+                       This session walks the doghouse-to-cabin transition on two real projects using Claude Code. A single-file JavaScript app that a request for tests forces into a testable core with boring DOM glue. A Spring Boot certificate service that started as a joke and ended with property-based tests on its cryptography. Along the way we do the read-only orientation pass that makes the agent mark where it is guessing, write the project memory that stops the next session from re-learning everything, decide what actually needs a test, and catch the failures that come with the territory. Tests the agent rewrote until they passed. A confident architecture map that disagreed with the code. A refactor that quietly changed behavior.
+                       <br/><br/>
+                       You'll leave with a triage sequence for any inherited agent-written codebase, the prompts that drive each step, a rule for knowing when to stop, and a public repository showing both projects before and after.</p>
                    </div>
                  </div>
-                 <div style="padding-left: 20px; width:500px;" onclick="openAbstract('souza')" title="Click for Abstract"><h2 class="text-white"><a href="#souzaCard" class="text-primary d-block mb-3">Growing Beyond Senior: Build Influence and Reputation Through Java, Open Source, and Community</a>
+                 <div style="padding-left: 20px; width:500px;" onclick="openAbstract('kousen')" title="Click for Abstract"><h2 class="text-white"><a href="#kousenCard" class="text-primary d-block mb-3">Someone Vibe-Coded It. Now It's Your Problem.</a></h2>
                  </div>
-                 <span style="padding-left: 20px">Bruno Souza</span>
-                 <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=NpwTbCHKDTo" target="_blank>">https://www.youtube.com/watch?v=NpwTbCHKDTo</a></p>
+                 <span style="padding-left: 20px">Ken Kousen</span>
+                 <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=A0szGGo-4fg&pp=0gcJCcQIAYcqIYzv" target="_blank>">https://www.youtube.com/watch?v=A0szGGo-4fg&pp=0gcJCcQIAYcqIYzv</a></p>
 
                  </div>
            </div>
          </div>
 
 
-          <div id="pooleCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+          <div id="bechbergerCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
             <div class="row align-items-center speaker">
               <div class="col-md-3 text-white mb-3 mb-md-0" style="width:300px"><span class="h4" id="session12Time"></span></div>
               <div class="col-lg-6">
                 <!-- The Modal -->
-                <div id="poole" class="modal">
+                <div id="bechberger" class="modal">
                   <!-- Modal content -->
                   <div class="modal-content">
                     <h3 style="color: red;">Abstract</h3>
+                    <p>Explores six low-level uses of native Java agents, including heap dump sanitization, JFR integration, heap watermark reactions, GC control, thread hiding, and interrupt suppression.</p>
                     <br/>
-                    <p>Designing APIs is an art, a creative exercise. Getting it right for the present is hard; getting it right for the future is even harder.<br><br>This talk explores designing resilient Java APIs for upward compatibility, consumability, and flexibility.<br><br>We’ll discuss the practicalities of ideas like encapsulation and inheritance, look at broader elements like consistency, effective communication of intent, and cover concepts like the Open-Closed Principle, Semantic Versioning, and other elements that are essential for seamless API evolution.<br><br>We’ll review real-world examples, Java gotchas, the latest Java API capabilities, API Check tools, and data and take a look at what Maven Central tells us about the challenge we all face (and just how good we collectively are).<br><br>Amazingly, good API design not only helps with evolving for the future, it makes the API more secure and reduces maintenance overheads - all while remaining flexible and consumable.<br><br>Time to break those bad design habits before they begin</p>
+                    <p>Native Java agents are usually used to observe the JVM. With a little HotSpot knowledge, they can also help you solve problems that are difficult or impossible to tackle with the standard Java APIs.
+                      <br/>
+                      In this talk, we’ll look at six practical and surprising use cases. We’ll show how to sanitize heap dumps before they are written to disk for GDPR compliance, turn JDK log events into JFR events, react to heap watermarks without polling, and disable garbage collection at runtime for controlled benchmarking.
+                      <br/>
+                      We’ll also explore more unusual applications: hiding Java threads from thread dumps and suppressing asynchronous interruptions such as Thread.interrupt().
+                      <br/>
+                      Along the way, we’ll look at HotSpot’s internal data structures and classes, and see how we use native hot patching to modify a running JVM. While these techniques are low-level and often version-specific, they can give you powerful new tools for solving JVM problems.</p>
                   </div>
                 </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('poole')" title="Click for Abstract"><h2 class="text-white"><a href="#pooleCard" class="text-primary d-block mb-3">Future-Proofing Java: The Art of Crafting Resilient APIs</a>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('bechberger')" title="Click for Abstract"><h2 class="text-white"><a href="#bechbergerCard" class="text-primary d-block mb-3">6 Things You Didn’t Know Native Java Agents Can Do</a></h2>
                 </div>
-                <span style="padding-left: 20px">Steve Poole</span>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=OdDdowKEnf8" target="_blank>">https://www.youtube.com/watch?v=OdDdowKEnf8</a></p>
+                <span style="padding-left: 20px">Johannes Bechberger</span>
+                <br/>
+                <span style="padding-left: 20px">Marco Sussitz</span>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=YyAghAZSTOA" target="_blank>">https://www.youtube.com/watch?v=YyAghAZSTOA</a></p>
               </div>
             </div>
           </div>
 
 
-          <div id="gronerCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+          <div id="sippachCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
             <div class="row align-items-center speaker">
               <div class="col-md-3 text-white mb-3 mb-md-0"  style="width: 300px;"><span class="h4" id="session13Time"></span></div>
               <div class="col-lg-6">
                 <!-- The Modal -->
-                <div id="groner" class="modal">
+                <div id="sippach" class="modal">
                   <!-- Modal content -->
                   <div class="modal-content">
                     <h3 style="color: red;">Abstract</h3>
+                    <p>A practical exploration of modern Java features, including records, sealed types, pattern matching, virtual threads, structured concurrency, and newer data transformation APIs.
+                    </p>
                     <br/>
-                    <p>Get hands-on experience with integrating AI capabilities into your Angular and Java projects. This talk will provide a step-by-step guide to setting up the integration, handling API calls, and processing AI-generated data. We'll focus on practical examples and real-world use cases to demonstrate how to create intelligent features that enhance your web applications.</p>
+                    <p>Java has evolved rapidly, but upgrading the JDK does not automatically make an application simpler or more effective. In this talk, we will look at the language features, APIs, and runtime improvements that make a practical difference when used together: records, sealed types, and pattern matching for clearer domain models; virtual threads and structured concurrency for more understandable concurrent code; and newer APIs for expressing data transformations. Rather than walk through release notes, we will use focused before-and-after examples to explore where these features help, what trade-offs they introduce, and how to adopt them incrementally in an existing codebase. Attendees will leave with concrete criteria for choosing modern Java features, a clearer picture of how they work together, and practical ideas for getting more value from recent Java releases.</p>
                   </div>
                 </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('groner')" title="Click for Abstract"><h2 class="text-white"><a href="#gronerCard" class="text-primary d-block mb-3">Building the Next Generation of Web Apps: Angular, Java, and the AI Revolution</a>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('sippach')" title="Click for Abstract"><h2 class="text-white"><a href="#sippachCard" class="text-primary d-block mb-3">Modern Java in Practice: The Features That Matter</a></h2>
                 </div>
-                <span style="padding-left: 20px">Loiane Groner</span>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=9KP4CYgeLok" target="_blank">https://www.youtube.com/watch?v=9KP4CYgeLok</a></p>
+                <span style="padding-left: 20px">Falk Sippach</span>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=EmNuebpmrKQ" target="_blank">https://www.youtube.com/watch?v=EmNuebpmrKQ</a></p>
               </div>
             </div>
           </div>
 
 
 
-          <div id="mehmandarovCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+          <div id="santanaCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
             <div class="row align-items-center speaker">
               <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session14Time"></span></div>
               <div class="col-lg-6">
                 <!-- The Modal -->
-                <div id="mehmandarov" class="modal">
+                <div id="santana" class="modal">
                   <!-- Modal content -->
                   <div class="modal-content">
                     <h3 style="color: red;">Abstract</h3>
+                    <p>Explores polyglot persistence in Java Enterprise, covering Jakarta Persistence, NoSQL, Data, and Query for relational, AI, analytics, and big data workloads.
+                    </p>
                     <br/>
-                    <p>Let's be honest: many of our so-called "REST" APIs aren't REST. They're just JSON-RPC over HTTP, with versioning challenges, brittle integrations, clumsy error handling, and a maintenance burden we all know too well.<br><br>Let's do something about this! We’ll go straight to the patterns that matter in production, tackling the real-world challenges head-on: building evolvable versioning strategies, designing sane error responses, providing clear API contracts, and demystifying the practical use of hypermedia (HATEOAS).<br><br>You'll leave with practical, battle-tested approaches for building APIs that are maintainable and scalable. We'll also discuss when to use REST and when alternatives like GraphQL or gRPC are a better tool for the job. All demos use Jakarta EE and MicroProfile, but the patterns can be applied to any modern web stack of your choosing.</p>
+                    <p>Enterprise software has grown significantly more complex. Modern Java enterprise systems must now manage transactional data, documents, key-value structures, large data volumes, AI workloads, analytics, and integration with multiple data sources.
+                      <br/><br/>
+                      This complexity makes persistence architecture a critical design decision.
+                      <br/><br/>
+                      In this session, you will learn how modern Java Enterprise applications can adopt polyglot persistence without fragmenting the persistence layer into disconnected technologies or vendor-specific APIs. We will discuss how various data models support different workloads, where relational and NoSQL databases are most effective, and how the Jakarta ecosystem is evolving to simplify and standardize these choices.
+                      <br/><br/>
+                      You will see the latest features in Jakarta Persistence, new resources in Jakarta NoSQL, the developing programming model of Jakarta Data including dynamic queries with restrictions, and Jakarta Query, which aims to provide a unified query foundation across these technologies.
+                      <br/><br/>
+                      By the end of the session, you will have a clearer architectural model for selecting the appropriate persistence strategy, limiting unnecessary coupling, and designing Java Enterprise applications that conform to diverse data, AI, and big data requirements.</p>
                   </div>
                 </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('mehmandarov')" title="Click for Abstract"><h2 class="text-white"><a href="#mehmandarovCard" class="text-primary d-block mb-3">API = Some REST and HTTP, right? RIGHT?!</a>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('santana')" title="Click for Abstract"><h2 class="text-white"><a href="#santanaCard" class="text-primary d-block mb-3">Java Enterprise in the Data Age: Simplifying Persistence inside Complex Systems</a></h2>
                 </div>
-                <span style="padding-left: 20px">Rustam Mehmandarov</span>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=3nnIOrb5BDA" target="_blank">https://www.youtube.com/watch?v=3nnIOrb5BDA</a></p>
+                <span style="padding-left: 20px">Otavio Santana</span>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=9VZQqJOHZQE" target="_blank">https://www.youtube.com/watch?v=9VZQqJOHZQE</a></p>
               </div>
             </div>
           </div>
@@ -573,170 +725,213 @@ function changeTimezones(){
 
 
 
-        </div> <!-- End Friday, January 23 2026 -->
+        </div> <!-- End Friday, January 22 2027 -->
 
-        <!-- Begin Monday, January 26 2026 -->
+        <!-- Begin Monday, January 25 2027 -->
         <div  class="row align-items-stretch program">
           <div class="site-section-heading">
-            <h2>Monday, January 26 2026</h2>
+            <h2>Monday, January 25 2027</h2>
           </div>
 
-          <div id="tudoseCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+          <div id="martinelliCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
            <div class="row align-items-center speaker">
              <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session15Time"></span></div>
              <div class="col-lg-6">
                <!-- The Modal -->
-               <div id="tudose" class="modal">
+               <div id="martinelli" class="modal">
                  <!-- Modal content -->
                  <div class="modal-content">
                    <h3 style="color: red;">Abstract</h3>
+                   <p>Two years of modernizing large Java applications from Swing and Eclipse RCP to the web using specifications, AI agents, skills, and MCP servers.</p>
                    <br/>
-                   <p>Today's AI agents are technological marvels, but their non-deterministic, "black box" nature makes them a risky foundation for industrial-scale software development. It's time to move beyond agent-based improvisation and embrace engineering discipline.<br><br>This talk introduces a fundamentally new architecture and an open-source tool, JAIG (Java AI-powered Code Generator), designed to tame the chaos of AI. We shift the paradigm from "chatting with an agent" to orchestrating deterministic, versionable, and testable workflows. We will demonstrate how our novel AI Interview process transforms ambiguous requirements into executable blueprints, and how these blueprints drive a transparent, reproducible code generation process.</p>
+                   <p>Most reports about Spec-Driven Development come from greenfield demos or small projects. This session draws on two years of modernizing large Java business applications with a spec-driven approach, moving them from Swing and Eclipse RCP to the web. These projects involve multiple teams, legacy systems, and various departments.
+                     <br/><br/>
+                     The session covers four questions. How should specifications be written so that an agent delivers usable code? How much of the generated code needs review, and where is the effort worthwhile? What do skills and MCP servers add in practice? And where does the approach reach its limits?
+                     <br/><br/>
+                     The talk includes a walkthrough of one real specification and the code an agent produced from it, plus examples of specifications that did not work. Examples come from ongoing projects built with Vaadin and jOOQ. The experiences apply to other Java or web stacks as well.</p>
                  </div>
                </div>
-               <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('tudose')" title="Click for Abstract"><h2 class="text-white"><a href="#tudoseCard" class="text-primary d-block mb-3">Beyond Agents: A New Architecture for Reproducible Code Generation Workflows</a>
+               <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('martinelli')" title="Click for Abstract"><h2 class="text-white"><a href="#martinelliCard" class="text-primary d-block mb-3">AI-Driven Modernization of Java Desktop Applications</a></h2>
                </div>
-               <span style="padding-left: 20px">Catalin Tudose</span>
-               <br/>
-               <span style="padding-left: 20px">Vladimir Sonkin</span>
-               <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=rN7yJH92Y5w" target="_blank">https://www.youtube.com/watch?v=rN7yJH92Y5w</a></p>
+               <span style="padding-left: 20px">Simon Martinelli</span>
+               <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=UFeyq0qoKEY" target="_blank">https://www.youtube.com/watch?v=UFeyq0qoKEY</a></p>
              </div>
            </div>
          </div>
 
-         <div id="martinelliCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+         <div id="fuscoCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
             <div class="row align-items-center speaker">
               <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session16Time"></span></div>
               <div class="col-lg-6">
                 <!-- The Modal -->
-                <div id="martinelli" class="modal">
+                <div id="fusco" class="modal">
 
                   <!-- Modal content -->
                   <div class="modal-content">
                     <h3 style="color: red;">Abstract</h3>
+                    <p>Explores LangChain4j’s evolving agentic framework, flexible orchestration patterns, and operational capabilities for tracing, persistence, workflow recovery, and human-in-the-loop control.</p>
                     <br/>
-                    <p class="mb-4" data-aos="fade-right" data-aos-delay="400"><strong>Programming Architect</strong><br/><br/><strong>Simon Martinelli is a Java Champion, Vaadin Champion, and Oracle ACE Pro, with over three decades of experience as a software architect, developer, consultant, and trainer.
-As the owner of Martinelli LLC, he specializes in optimizing full-stack development with Java using AI and has a deep focus on modern architectures and software modernization.
-He frequently shares his expertise by speaking at international conferences, writing articles, and maintaining his blog, Keep IT Simple: https://martinelli.ch.
-His passion for teaching is reflected in his work as a lecturer at two universities in Switzerland. </p>
+                    <p>Last year, we introduced the first version of LangChain4j's agentic framework and explored the core patterns behind agentic AI systems.
+                      Since then, real-world usage, community feedback, and a lot of experimentation have taught us that production-ready agentic systems need more than a fixed set of predefined patterns. Different use cases need different trade-offs, and a predefined list can only take you so far.
+                      <br/>
+                      In this session, we'll show how LangChain4j's agentic support has evolved. We have moved toward a more flexible orchestration model that lets developers compose their own strategies, while also allowing us to grow the library of built-in patterns. We will demonstrate in practice how these new patterns work discussing their respective pros and cons and fields of applicability.
+                      <br/>
+                      We'll also cover the operational capabilities added to the framework to make these workloads production-ready. You'll see how to observe and trace agent execution, persist state, recover long-running workflows after failures, and handle human-in-the-loop pauses without losing control of the process.
+                      <br/>
+                      Join us as we demonstrate these new features along with their trade-offs, and learn what it takes to build robust, production-ready agentic systems.</p>
                   </div>
 
                 </div>
-                <div style="padding-left: 20px; width:500px;" onclick="openAbstract('martinelli')" title="Click for Abstract"><h2 class="text-white"><a href="#martinelliCard" class="text-primary d-block mb-3">Spec-driven Development: How AI Changed Everything (And Nothing)</a>
+                <div style="padding-left: 20px; width:500px;" onclick="openAbstract('fusco')" title="Click for Abstract"><h2 class="text-white"><a href="#fuscoCard" class="text-primary d-block mb-3">A Year of Agentic AI Evolution: Lessons Learned Building Production-grade Agentic Systems</a></h2>
                 </div>
-                <span style="padding-left: 20px">Simon Martinelli</span>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=yBQIClXHdu8" target="_blank">https://www.youtube.com/watch?v=yBQIClXHdu8</a></p>
+                <span style="padding-left: 20px">Mario Fusco</span>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=E05HP_7mqEg" target="_blank">https://www.youtube.com/watch?v=E05HP_7mqEg</a></p>
               </div>
             </div>
           </div>
 
 
 
-         <div id="sippachCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+         <div id="deandreaCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
              <div class="row align-items-center speaker">
                <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session17Time"></span></div>
                <div class="col-lg-6">
                  <!-- The Modal -->
-                 <div id="sippach" class="modal">
-                   <!-- Modal content -->
+                 <div id="deandrea" class="modal">
                    <div class="modal-content">
                      <h3 style="color: red;">Abstract</h3>
+                     <p>Explore Docling Java, an open-source JVM toolkit for transforming complex documents into structured data and building effective RAG pipelines for AI applications.
+                     </p>
                      <br/>
-                     <p>One of the great advantages of Java was and is the static, strong type system. This helps millions of developers detect errors at compile time and makes development more robust and efficient. However, Java's distinction between primitive and reference types has been a heavy burden. The primitive data types introduced around 30 years ago for performance reasons do not integrate well with modern approaches such as generics, stream API or pattern matching.<br><br>Value Objects will provide a remedy and combine the advantages of both worlds. This will allow us to design immutable data types (state and behavior, but without their own identity) that behave like primitive data types. This not only increases performance and reduces memory consumption, it also increases readability and maintainability, as we can then define expressive yet performant types much more easily according to the ideas of DDD.<br><br>The project Valhalla has been working on this major change to Java's type system for around 10 years. There are a number of complex issues involved, such as how to handle default values and null values, the conversion of wrapper types, and the use of generic typing. In the summer of 2024, Java's Language architect Brian Goetz announced that after a long time, a breakthrough in implementation had been achieved. So let's take a look together at how value classes, null-restricted and nullable types, and extended primitive boxing will change the way we program in the future.</p>
+                     <p>We blame the model when AI hallucinates. But the most common cause isn't a flawed model — it's flawed data. Or worse, no meaningful data at all.
+                       <br/>
+                       A document might look perfect on screen, but underneath it's often a flat stream of characters without structure and headings that are just big bold text, tables reduced to a jumble of disconnected cells, figures with captions that bear no relationship to the image they describe, and footnotes scattered wherever the layout engine decided to put them. The relationships between sections, the hierarchy of content, the intent behind a table, etc is lost. What looks like rich, structured content to a human is, to an AI, little more than an undifferentiated wall of tokens.
+                       <br/>
+                       Enter Docling, an open-source toolkit that tackles this problem head-on: it converts messy, real-world documents into clean, structured, AI-ready data. It understands page layout, table structure, reading order, formulas, and code blocks, producing a rich unified document representation that downstream AI systems can actually reason over.
+                       <br/>
+                       The catch? Everything we've described lives in the Python ecosystem. And last time I checked, I'm a Java Champion! Does that mean I'm out of luck? Spoiler - no! That's exactly the gap Docling Java was built to close!
+                       <br/>
+                       In this session, I'll introduce Docling Java and dive into how it brings first-class document intelligence to the JVM. I'll walk through the library's architecture and show how it plugs naturally into the frameworks and AI stacks you're likely already using.
+                       <br/>
+                       Along the way, I'll build up from simple to more sophisticated patterns, with a particular focus on building RAG pipelines that produce the kind of meaningful, structured data that gives your model a fighting chance to stop taking the blame. By the end, you'll leave with concrete, runnable patterns you can take back to your own Java codebase.</p>
                    </div>
+                   </div>
+
+                 <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('deandrea')" title="Click for Abstract"><h2 class="text-white"><a href="#deandreaCard" class="text-primary d-block mb-3">Garbage In, Insight Out: Document Intelligence for AI-Infused Java Applications</a></h2>
                  </div>
-                 <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('sippach')" title="Click for Abstract"><h2 class="text-white"><a href="#sippachCard" class="text-primary d-block mb-3">Value Objects - the next big thing in Java</a>
-                 </div>
-                 <span style="padding-left: 20px">Falk Sippach</span>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=7HU8uB8CmLA" target="_blank">https://www.youtube.com/watch?v=7HU8uB8CmLA</a></p>
+                 <span style="padding-left: 20px">Eric Deandrea</span>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=XftxGGyEQHE" target="_blank">https://www.youtube.com/watch?v=XftxGGyEQHE</a></p>
 
                </div>
              </div>
            </div>
 
 
-         <div id="nogueiraCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+         <div id="durandCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
            <div class="row align-items-center speaker">
              <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session18Time"></span></div>
              <div class="col-lg-6">
                <!-- The Modal -->
-               <div id="nogueira" class="modal">
-                 <!-- Modal content -->
+               <div id="durand" class="modal">
                  <div class="modal-content">
                    <h3 style="color: red;">Abstract</h3>
+                   <p>An honest field report on Vidocq, an AI spec-driven, modular MicroProfile 7.2 runtime and the challenges of validating and maintaining its generated code.</p>
                    <br/>
-                   <p>The presentation starts by addressing common testing pitfalls in distributed systems, like using in-memory databases, brittle mocks, and flaky async tests. It introduces a real-world fintech architecture with microservices, multiple databases, external APIs, and asynchronous workflows. The core strategy covers five areas: using real dependencies, avoiding in-memory DBs, virtualizing external systems, testing async flows properly, and establishing strong API governance. Through code examples and practical tips, the session shows how to build fast, reliable, and realistic test pipelines that boost confidence in complex systems.</p>
+                   <p>Writing a Jakarta EE runtime from scratch used to take a team years. Vidocq started as an experiment: could specifications, being precise and testable by design, serve as the input for spec-driven development with AI agents?
+                     Eight months later, Vidocq is a modular open source suite targeting MicroProfile 7.2: Vauban, a build-time CDI 4.1 container based on annotation processing, java Modules-first and using ScopedValue instead of ThreadLocal; Chappe for HTTP; Cassini for Jakarta REST; Champollion for JSON-B and JSON-P; plus MicroProfile Config and Health.
+                     This session is an honest field report. We will look at what makes a specification a good prompt, why the TCK is the only thing that keeps this approach honest, and where AI-generated code creates knowledge debt that a human maintainer has to pay back.</p>
                  </div>
                </div>
-               <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('nogueira')" title="Click for Abstract"><h2 class="text-white"><a href="#nogueiraCard" class="text-primary d-block mb-3">Test Smarter, Not Harder: Achieving Confidence in Complex Distributed Systems</a>
+               <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('durand')" title="Click for Abstract"><h2 class="text-white"><a href="#durandCard" class="text-primary d-block mb-3">Discover Vidocq: the new MicroProfile 7.2 Runtime built with AI Spec-Driven Development</a></h2>
                </div>
-               <span style="padding-left: 20px">Elias Nogueira</span>
-               <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=8IZ1U0Zrncw" target="_blank">https://www.youtube.com/watch?v=8IZ1U0Zrncw</a></p>
+               <span style="padding-left: 20px">Antoine Sabot-Durand</span>
+               <br/>
+               <span style="padding-left: 20px">Yand Blazard</span>
+               <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=7pzQ5J5-5EQ" target="_blank">https://www.youtube.com/watch?v=7pzQ5J5-5EQ</a></p>
              </div>
            </div>
          </div>
 
 
-         <div id="drotbohmCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+         <div id="horstmannCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
            <div class="row align-items-center speaker">
              <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session19Time"></span></div>
              <div class="col-lg-6">
                <!-- The Modal -->
-               <div id="drotbohm" class="modal">
+               <div id="horstmann" class="modal">
                  <!-- Modal content -->
                  <div class="modal-content">
                    <h3 style="color: red;">Abstract</h3>
+                   <p>A panel examines how AI is changing software engineering education and which timeless and industry-relevant skills junior developers should learn.</p>
                    <br/>
-                   <p>To separate technical from domain code, architectural approaches like Hexagonal or Onion Architecture are currently all the rage. However, discussions about their semantic details and their mapping to the source code structure of software projects are at least equally ubiquitous.<br><br>How much abstraction and mapping between architectural concepts is needed? Is persistence metadata in the domain model heresy? Above all: what is the actual goal of the exercise, and: does it have to be so complicated?<br><br>We address these and other questions in a theoretical overview and by looking at concrete examples. We discuss the trade-offs of different approaches and how various tools and libraries help us to maintain the intended structure.</p>
+                   <p>Prospective software engineers used to have a standard educational path: programming, data structures, algorithms, hardware, operating systems, databases, design and architecture patterns. AI has broken this consensus. In this panel discussion, we will ponder what colleges should teach and what students should learn in the age of AI. From the industry perspective, what skills are expected of new graduates? From the college perspective, what principles are timeless even when the bots do all the coding? Join educational book authors Cassandra Chin and Cay Horstmann, and industry experts Mary Grygleski and Rustam Mehmandarov for an engaging and interactive discussion. Bring your questions, thoughts and comments for the panelists!</p>
                  </div>
                </div>
-               <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('drotbohm')" title="Click for Abstract"><h2 class="text-white"><a href="#drotbohmCard" class="text-primary d-block mb-3">Domain-centric? Why Hexagonal- and Onion-Architecture are answers to the wrong question</a>
+               <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('horstmann')" title="Click for Abstract"><h2 class="text-white"><a href="#horstmannCard" class="text-primary d-block mb-3">Java and AI--What Should Junior Developers Learn?</a></h2>
                </div>
-               <span style="padding-left: 20px">Oliver Drotbohm</span>
-               <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=KoTBGbCk4_I" target="_blank">https://www.youtube.com/watch?v=KoTBGbCk4_I</a></p>
+               <span style="padding-left: 20px">Cay Horstmann</span>
+               <br/>
+               <span style="padding-left: 20px">Cassandra Chin</span>
+               <br/>
+               <span style="padding-left: 20px">Rustam Mehmandarov</span>
+               <br/>
+               <span style="padding-left: 20px">Henri Tremblay</span>
+               <br/>
+               <span style="padding-left: 20px">Mary Grygleski</span>
+               <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=-7y2A5YEP2Q" target="_blank">https://www.youtube.com/watch?v=-7y2A5YEP2Q</a></p>
              </div>
            </div>
          </div>
 
 
-         <div id="vilaCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+         <div id="mehmandarovCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
            <div class="row align-items-center speaker">
              <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session20Time"></span></div>
              <div class="col-lg-6">
                <!-- The Modal -->
-               <div id="vila" class="modal">
+               <div id="mehmandarov" class="modal">
                  <!-- Modal content -->
                  <div class="modal-content">
                    <h3 style="color: red;">Abstract</h3>
+                   <p>Explore five patterns for building secure, observable, maintainable, and evolution-friendly production APIs using Java, Jakarta EE, and MicroProfile.</p>
                    <br/>
-                   <p>🤖 AI code assistants are everywhere in Java development! They promise speed, but let's be honest, blindly accepting suggestions or falling into "vibe coding" often leads straight to confusing code and technical debt. 🤔 Sound familiar?<br><br>Want to actually master these tools? Ready to unlock truly productive AI collaboration and boost your speed without sacrificing quality? ✨ This talk reveals the 7 key habits and critical mindset shifts that separate frustrating AI interactions from game-changing results.<br><br>We'll skip the hype and focus on the practical secrets for working with your AI assistant smartly in your Java workflow.<br><br>The Golden Rule? Simple: whether you wrote the line or the AI did, you own the code. (git blame doesn't point to 'code assistant'! ❗) That's habit #1 – come to the talk to discover the other 6!<br><br>Knowing these habits is crucial, because shipping AI-assisted code with confidence requires more than just hitting 'accept'. Solid checks and a clear view of code quality are non-negotiable.<br><br>Join this session to learn the habits that will transform how you build Java code with AI. Walk away ready to make these tools work for you, faster and safer! ✅🚀</p>
+                   <p>Writing a "Hello World" endpoint is easy. But building an API that is secure, observable, and capable of evolving without breaking every client? That’s where the real engineering happens. We often pollute our business logic with validation, security checks, and boilerplate, creating a maintenance nightmare.
+                     <br/><br/>
+                     It’s time to clean up our act. In this session, we’ll move beyond basic CRUD to explore 5 essential patterns for building production-grade APIs.
+                     <br/><br/>
+                     The code examples will be in Java and we will combine standard Jakarta EE/MicroProfile features with powerful custom implementations to tackle the cross-cutting concerns that matter most. However, the concepts can be applied to other programming languages as well.</p>
                  </div>
                </div>
-               <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('vila')" title="Click for Abstract"><h2 class="text-white"><a href="#vilaCard" class="text-primary d-block mb-3">Seven Habits of Highly Effective AI Java Coding</a>
+               <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('mehmandarov')" title="Click for Abstract"><h2 class="text-white"><a href="#mehmandarovCard" class="text-primary d-block mb-3">An Opinionated Guide to Bulletproof APIs</a></h2>
                </div>
-               <span style="padding-left: 20px">Jonathan Vila López</span>
-               <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=3kBc0mE1MBw" target="_blank>">https://www.youtube.com/watch?v=3kBc0mE1MBw</a></p>
+               <span style="padding-left: 20px">Rustam Mehmandarov</span>
+               <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=rXwT9mXnrhE" target="_blank>">https://www.youtube.com/watch?v=rXwT9mXnrhE</a></p>
              </div>
            </div>
          </div>
 
 
-         <div id="mannCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+         <div id="mayersCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
            <div class="row align-items-center speaker">
              <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session21Time"></span></div>
              <div class="col-lg-6">
                <!-- The Modal -->
-               <div id="mann" class="modal">
+               <div id="mayers" class="modal">
                  <div class="modal-content">
                    <h3 style="color: red;">Abstract</h3>
+                   <p>A neuroscience-based session on understanding and managing impostor syndrome and self-doubt among software developers.</p>
                    <br/>
-                   <p>What’s wonderful about Java is that it's over 30 years old and still evolving—there’s a new release every six months! This means there are countless legacy systems that can be modernized to take advantage of new Java features and updated libraries. The primary driver for upgrading older systems is security—older versions of libraries often contain vulnerabilities. However, modernization can also bring additional benefits, such as improved performance and a better developer experience.<br><br>In this talk, we’ll explore a real-world project that modernized a mission-critical application using OpenRewrite, combined with deep expertise in technologies like Spring and Java/Jakarta EE. Join this session to gain insights that can help you modernize that aging back-office system in the corner—or the mission-critical app at the heart of your business.</p>
+                   <p>"Whether you think you can or you think you can't – you're right."
+                     <br/><br/>
+                     In software, we trust the logic of our systems, but the "human hardware" running the code often executes a background process of self-doubt. Imposter Syndrome isn't a permanent bug; it's a physiological response hard-coded into our biology. From junior devs facing their first pull request to Java Champions keynote-ing at international conferences, the "fraud detection" alert is a universal experience.
+                     <br/><br/>
+                     This session deconstructs the neuroscience behind this phenomenon—from the amygdala's "fight-or-flight" triggers to the cognitive effects of cortisol. We will move beyond the "soft skill" fluff to examine practical, iterative steps for managing these triggers.</p>
                  </div>
                </div>
-               <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('mann')" title="Click for Abstract"><h2 class="text-white"><a href="#mannCard" class="text-primary d-block mb-3">Modernizing the Mission Critical with OpenRewrite and AI</a>
+               <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('mayers')" title="Click for Abstract"><h2 class="text-white"><a href="#mayersCard" class="text-primary d-block mb-3">rm -rf self-doubt: Debugging Impostor Syndrome for Developers</a></h2>
                </div>
-               <span style="padding-left: 20px">Kito Mann</span>
-               <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=-aDxjaXT3FI" target="_blank">https://www.youtube.com/watch?v=-aDxjaXT3FI</a></p>
+               <span style="padding-left: 20px">Vincent Mayers</span>
+               <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=nbwMalpmJ5c" target="_blank">https://www.youtube.com/watch?v=nbwMalpmJ5c</a></p>
              </div>
            </div>
          </div>
@@ -746,94 +941,115 @@ His passion for teaching is reflected in his work as a lecturer at two universit
 
 
 
-       </div> <!-- End Monday, January 26 2026 -->
+       </div> <!-- End Monday, January 25 2026 -->
 
-        <!-- Begin Tuesday, January 27 -->
+        <!-- Begin Tuesday, January 26 -->
         <div class="row align-items-stretch program">
           <div class="site-section-heading">
-            <h2>Tuesday, January 27 2026</h2>
+            <h2>Tuesday, January 26 2026</h2>
           </div>
-          <div id="delporteCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+          <div id="tremblayCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
             <div class="row align-items-center speaker">
               <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session22Time"></span></div>
-              <div class="col-lg-6">
-                <!-- The Modal -->
-                <div id="delporte" class="modal">
-                  <div class="modal-content">
-                    <h3 style="color: red;">Abstract</h3>
-                    <br/>
-                    <p>Since 2012, Pi4J has enabled Java to control electronic components connected to the Raspberry Pi's GPIO pins. However, both Java and the Raspberry Pi have evolved significantly since then. Supporting new hardware has been a challenge, requiring multiple implementations in the Pi4J library with a significant amount of complex code based on the Java Native Interface (JNI) and Java Native Access (JNA).<br><br>The Foreign Function & Memory (FFM) API, finalized in Java 22, promised to make such integrations with native code a lot easier. With Java reaching a new Long Term Support version, the Pi4J project bumped to Java 25 and makes full use of FFM!<br><br>In this talk, you’ll learn how this FFM implementation is much easier to support and achieves high performance due to less memory copying and less interop code. It will also help improve the Pi4J project by reducing dependencies, minimizing the JAR footprint, supporting additional protocols, and enhancing compatibility with more SoCs.<br><br>Through live demos, you will learn how to control LEDs, read buttons, interface with LCD displays, and gather sensor data. You'll see how FFM makes hardware interaction as natural as regular Java programming, and you will be ready to start your own experiments as soon as you arrive home.<br><br><strong>Target audience:</strong> Java developers interested in IoT, embedded systems, and hardware programming. Basic Java knowledge is required, but no prior experience with Pi4J or electronics is needed.</p>
-                  </div>
-                </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('delporte')" title="Click for Abstract"><h2 class="text-white"><a href="#delporteCard" class="text-primary d-block mb-3">The Wait is Over: Foreign Function & Memory (FFM) API brings modern Java to the Raspberry Pi</a>
-                </div>
-                <span style="padding-left: 20px">Frank Delporte</span>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=y5J5h2PPae0" target="_blank>">https://www.youtube.com/watch?v=y5J5h2PPae0</a></p>
-              </div>
-            </div>
-          </div>
-
-
-
-          <div id="kousenCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
-            <div class="row align-items-center speaker">
-              <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session23Time"></span></div>
-              <div class="col-lg-6">
-                <!-- The Modal -->
-                <div id="kousen" class="modal">
-                  <div class="modal-content">
-                    <h3 style="color: red;">Abstract</h3>
-                    <br/>
-                    <p>LLM agents are powerful, but no single one can cover every real-world task. This session shows what happens when you orchestrate multiple agents instead of relying on just one. We’ll explore four concrete experiments: running multiple agents in parallel with LangChain4j and Spring AI; manually coordinating Gemini CLI, Codex CLI, and Claude Code on the same code base; wrapping Gemini in an MCP server so it can be invoked by other tools; and creating a Claude Code sub-agent that delegates to Gemini while conserving context window tokens. You’ll see where orchestration pays off, where it gets messy, and what it suggests about the future of applied multi-agent AI.</p>
-                  </div>
-                </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('kousen')" title="Click for Abstract"><h2 class="text-white"><a href="#kousenCard" class="text-primary d-block mb-3">When One Agent Isn’t Enough: Experiments with Multi-Agent AI</a>
-                </div>
-                <span style="padding-left: 20px">Kenneth Kousen</span>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=ns4EMx-g_iw" target="_blank>">https://www.youtube.com/watch?v=ns4EMx-g_iw</a></p>
-              </div>
-            </div>
-          </div>
-
-
-
-           <div id="tremblayCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
-            <div class="row align-items-center speaker">
-              <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session24Time"></span></div>
               <div class="col-lg-6">
                 <!-- The Modal -->
                 <div id="tremblay" class="modal">
                   <div class="modal-content">
                     <h3 style="color: red;">Abstract</h3>
+                    <p>A review of the new features expected in Java 28, arriving in March, with context on changes since Java 25.</p>
                     <br/>
-                    <p>Virtual threads, pattern matching, garbage collector, value types, integrity by default, AOT. So much new cool stuff packed in this brand new Java 25.<br><br>Come have a look with me. Live coded.</p>
+                    <p>Java 28 is coming in March. We've been a long way since Java 25. Let's have a look at all the cool new features you should be aware of.</p>
                   </div>
                 </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('tremblay')" title="Click for Abstract"><h2 class="text-white"><a href="#tremblayCard" class="text-primary d-block mb-3">Java 25 (LTS): Virtually the best version ever</a>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('tremblay')" title="Click for Abstract"><h2 class="text-white"><a href="#tremblayCard" class="text-primary d-block mb-3">Almost Java 28</a></h2>
                 </div>
                 <span style="padding-left: 20px">Henri Tremblay</span>
-
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=iUT8JRnQZbs" target="_blank">https://www.youtube.com/watch?v=iUT8JRnQZbs</a></p>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=2kNgkKRtmzU" target="_blank>">https://www.youtube.com/watch?v=2kNgkKRtmzU</a></p>
               </div>
             </div>
           </div>
 
-          <div id="fichtnerCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+
+
+          <div id="ohCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+            <div class="row align-items-center speaker">
+              <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session23Time"></span></div>
+              <div class="col-lg-6">
+                <!-- The Modal -->
+                <div id="oh" class="modal">
+                  <div class="modal-content">
+                    <h3 style="color: red;">Abstract</h3>
+                    <p>Explores stateless HTTP for MCP servers and combines it with Quarkus, AOT compilation, and reactive routing to build scalable, memory-efficient AI microservices.</p>
+                    <br/>
+                    <p>Join us for a deep dive into the evolution of the Model Context Protocol (MCP) as we explore the shift from stateful, session-heavy architectures to stateless, cloud-native deployments.
+                      In this session, we will examine how the latest updates to the MCP specification introduce a stateless HTTP foundation, enabling MCP servers to function as lightweight, independent microservices. We’ll discuss the operational advantages of this paradigm shift, including simplified load balancing and the ability to scale down to zero when traffic stops.
+                      Additionally, we will demonstrate how combining this stateless architecture with cloud-native Java—specifically using Quarkus—creates the ultimate stack for high-density AI infrastructure. You’ll learn how to leverage Ahead-of-Time (AOT) compilation and reactive routing to build highly specialized, memory-efficient MCP tools that start instantly. Whether you are building database-lookup tools or internal API proxies, you'll walk away with the knowledge to design predictable, scalable, and reliable AI systems for enterprise production environments.
+                    </p>
+                  </div>
+                </div>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('oh')" title="Click for Abstract"><h2 class="text-white"><a href="#ohCard" class="text-primary d-block mb-3">Going Stateless: Scaling MCP Servers to the Cloud Native Java and HTTP</a></h2>
+                </div>
+                <span style="padding-left: 20px">Daniel Oh</span>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=FcJloPk8fIo" target="_blank>">https://www.youtube.com/watch?v=FcJloPk8fIo</a></p>
+              </div>
+            </div>
+          </div>
+
+
+
+           <div id="souzaCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+            <div class="row align-items-center speaker">
+              <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session24Time"></span></div>
+              <div class="col-lg-6">
+                <!-- The Modal -->
+                <div id="souza" class="modal">
+                  <div class="modal-content">
+                    <h3 style="color: red;">Abstract</h3>
+                    <p>An interactive presentation explores seven strategies, skills, and decisions developers can use to build resilient careers amid AI-driven changes in software development.</p>
+                    <br/>
+                    <p>Are you also wondering where you fit in all of this?
+                      <br/><br/>
+                      Every day, you are bombarded with claims that AI will transform software development. Is this an unprecedented opportunity or an existential threat?
+                      <br/><br/>
+                      After more than 30 years in the software industry, I've seen technologies create opportunities, destroy opportunities, and completely reshape careers.
+                      <br/><br/>
+                      Yet... there are always professionals who seem to thrive regardless of the changes happening around them.
+                      <br/><br/>
+                      Why do some become more valuable... while others struggle?
+                      <br/><br/>
+                      In this interactive presentation, you'll face the myths around AI head-on and explore why some developers create more opportunities for themselves in the age of AI... while others are left afraid and scrambling to keep up.
+                      <br/><br/>
+                      You'll look beyond the headlines and discover the skills, behaviors, and decisions that continue to create opportunities... even during times of massive technological change.
+                      <br/><br/>
+                      Because the future may belong to those who understand something deeper than technology itself...</p>
+                  </div>
+                </div>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('souza')" title="Click for Abstract"><h2 class="text-white"><a href="#souzaCard" class="text-primary d-block mb-3">7 Ways You Can Build an Amazing Dev Career in the AI Era</a></h2>
+                </div>
+                <span style="padding-left: 20px">Bruno Souza</span>
+
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=lXmhhzXilLk" target="_blank">https://www.youtube.com/watch?v=lXmhhzXilLk</a></p>
+              </div>
+            </div>
+          </div>
+
+          <div id="mannCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
             <div class="row align-items-center speaker">
               <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session25Time"></span></div>
               <div class="col-lg-6">
                 <!-- The Modal -->
-                <div id="fichtner" class="modal">
+                <div id="mann" class="modal">
                   <div class="modal-content">
                     <h3 style="color: red;">Abstract</h3>
+                    <p>A panel examines how AI is changing software engineering education and which timeless and industry-relevant skills junior developers should learn.</p>
                     <br/>
-                    <p>Java has been around for decades, and so has your codebase. Keeping up with the latest Java versions, frameworks, and best practices isn't just about staying current—it’s about making your applications easier to maintain, faster to develop, and more attractive to both developers and customers. But where do you start?<br><br>In this session, we’ll take a pragmatic approach to modernizing Java applications with minimal disruption and maximum value. We’ll cover:<br><br>Upgrading Java versions with OpenRewrite – Reduce technical debt, adopt the latest language features, and lower maintenance costs with automated refactoring.<br>Moving from Swing to Vaadin – Preserve your business logic while transitioning from legacy desktop applications to modern web frontends.<br>The human factor – Modernization isn’t just about code; it’s about people. Learn how to keep your current team engaged, avoid unnecessary retraining, and make your project more attractive to new talent.<br><br>With over two decades of Java experience, I’ll share hard-earned insights and real-world strategies that you can start applying today. If your Java applications feel stuck in the past, this talk will show you how to bring them into the future—without rewriting everything from scratch.</p>
+                    <p>Prospective software engineers used to have a standard educational path: programming, data structures, algorithms, hardware, operating systems, databases, design and architecture patterns. AI has broken this consensus. In this panel discussion, we will ponder what colleges should teach and what students should learn in the age of AI. From the industry perspective, what skills are expected of new graduates? From the college perspective, what principles are timeless even when the bots do all the coding? Join educational book authors Cassandra Chin and Cay Horstmann, and industry experts Mary Grygleski and Rustam Mehmandarov for an engaging and interactive discussion. Bring your questions, thoughts and comments for the panelists!</p>
                   </div>
                 </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('fichtner')" title="Click for Abstract"><h2 class="text-white"><a href="#fichtnerCard" class="text-primary d-block mb-3">Java Modernization: Breathe New Life into Your Codebase Without Breaking the Bank</a>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('mann')" title="Click for Abstract"><h2 class="text-white"><a href="#mannCard" class="text-primary d-block mb-3">Bean Validation: The Hidden Jewel of Enterprise Java</a></h2>
                 </div>
-                <span style="padding-left: 20px">Richard Fichtner</span>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=HDB06Fmmgjs" target="_blank">https://www.youtube.com/watch?v=HDB06Fmmgjs</a></p>
+                <span style="padding-left: 20px">Kito Mann</span>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=1Q7mGqkNR3w" target="_blank">https://www.youtube.com/watch?v=1Q7mGqkNR3w</a></p>
               </div>
             </div>
           </div>
@@ -841,74 +1057,95 @@ His passion for teaching is reflected in his work as a lecturer at two universit
 
 
 
-          <div id="cumminsCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+          <div id="vosCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
             <div class="row align-items-center speaker">
               <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session26Time"></span></div>
               <div class="col-lg-6">
                 <!-- The Modal -->
-                <div id="cummins" class="modal">
+                <div id="vos" class="modal">
                   <div class="modal-content">
                     <h3 style="color: red;">Abstract</h3>
-                    <br/>
-                    <p>
-                      Let’s abuse the tools! Everyone knows Quarkus is computationally efficient, expressive, and rock-solid for production. But did you know that we can use Quarkus efficiency to build applications that shouldn’t go anywhere *near* production?
-                      <br><br>
-                      In this demo-driven session, Holly will put the joy into “developer joy”. She’ll show you all sorts of things you can do with Quarkus that you probably shouldn’t:
-                      <br><br>
-                      - Build an LLM-powered app that’s *guaranteed* to hallucinate, because you can do more than you think with guardrails,  and truth is so boring<br>
-                      - Write your business code in rockstarlang, because everything should be a hair metal ballad<br>
-                      - Use Minecraft as your observability client, because the LGTM stack doesn’t have enough explosions<br>
-                      - Write a CLI for generating memes faster, because everything is better on the command-line<br>
-                      - Benchmark an application against a grapefruit, because metric units aren’t tasty<br><br>
-                      Business value? Learning? If you insist. As well as absurd demos, you’ll leave this session with a deeper understanding of how to get the most out of Quarkus and Java. There will be  Quarkus best practices, powerful integrations, and nifty use cases alongside the silly explosions and grapefruit.
-                    </p>
+                    <p>Demonstrates how Java's Vector API accelerates matrix multiplications in the Strange quantum computer simulator across JIT and hardware configurations.</p>
+                    <br/><br/>
+                    <p>The Vector API is still in the incubation phase, but some of its capabilities are ready to use. Its SIMD capabilities allow hardware vector registers to be used more efficiently, leading to hardware-accelerated performance in arithmetic computations, e.g. matrix multiplications.
+                      <br/><br/>
+                      Matrix multiplications are heavily used in Quantum Computer simulators. In this session, we will show how using the Vector API drastically improves the performance of Strange, which is a Quantum Computer simulator written in Java (see https://github.com/redfx-quantum/strange).
+                      <br/><br/>
+                      Suggested agenda:
+                      <br/>
+                      * light-weight intro/explanation of the basic concepts of Quantum Computing
+                      <br/>
+                      * introduce Quantum Computer simulators, and their dependency on matrix multiplications
+                      <br/>
+                      * show existing code
+                      <br/>
+                      * briefly introduce the Vector API
+                      <br/>
+                      * replace existing code with Vector-API based code
+                      <br/>
+                      * show performance gains for different situations (e.g. before/after JIT kicks in, and on different systems with different register sizes)
+                      <br/>
+                      * key takeaways</p>
                   </div>
                 </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('cummins')" title="Click for Abstract"><h2 class="text-white"><a href="#cumminsCard" class="text-primary d-block mb-3">Six and a half ridiculous things to do with Quarkus</a>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('vos')" title="Click for Abstract"><h2 class="text-white"><a href="#vosCard" class="text-primary d-block mb-3">Leveraging the Vector API in Quantum Computing</a></h2>
                 </div>
-                <span style="padding-left: 20px">Holly Cummins</span>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=hdcaq7pN-vo" target="_blank>">https://www.youtube.com/watch?v=hdcaq7pN-vo</a></p>
+                <span style="padding-left: 20px">Johan Vos</span>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=S-jtuEeE0zo" target="_blank>">https://www.youtube.com/watch?v=S-jtuEeE0zo</a></p>
               </div>
             </div>
           </div>
-
-          <div id="coolsCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
-            <div class="row align-items-center speaker">
-              <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session27Time"></span></div>
-              <div class="col-lg-6">
-                <!-- The Modal -->
-                <div id="cools" class="modal">
-                  <div class="modal-content">
-                    <h3 style="color: red;">Abstract</h3>
-                    <br/>
-                    <p>Every Christmas Eve, Santa faces a monumental challenge: delivering gifts to millions of children around the world in just one night. There’s no time for detours, and a well-crafted plan is essential!<br><br>In this talk, we’ll help Santa find the optimal travel route for his journey using Timefold, an open-source AI solver. By setting up some basic domain classes, you'll be able to tackle vehicle routing problems without getting lost in the magic (aka math).<br>Through a series of live demos, you'll see practical examples in action and leave with a powerful new tool in your problem-solving toolbox.<br><br>So join in and let's use our favorite programming language to make sure everyone gets their presents under the Christmas tree!</p>
-                  </div>
-                </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('cools')" title="Click for Abstract"><h2 class="text-white"><a href="#coolsCard" class="text-primary d-block mb-3">Optimizing Santa's travels in Java with Timefold</a>
-                </div>
-                <span style="padding-left: 20px">Tom Cools</span>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=DjPUvFXfkas" target="_blank">https://www.youtube.com/watch?v=DjPUvFXfkas</a></p>
-              </div>
-            </div>
-          </div>
-
 
           <div id="rahmanCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
             <div class="row align-items-center speaker">
-              <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session28Time"></span></div>
+              <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session27Time"></span></div>
               <div class="col-lg-6">
                 <!-- The Modal -->
                 <div id="rahman" class="modal">
                   <div class="modal-content">
                     <h3 style="color: red;">Abstract</h3>
+                    <p>Live coding with JDK 25 explores virtual-thread bottlenecks, queue control, lock contention, and why timeouts, cancellation, and cleanup do not guarantee stopped work.</p>
                     <br/>
-                    <p>Modern Java has evolved into a powerful, expressive language by quietly adopting the best ideas from its peers without compromising its core principles of readability, safety, and performance. In this talk, we'll explore how Java 25 now competes head-to-head with languages like Kotlin, Scala, Rust, and Go.<br><br>- Pattern Matching that's as expressive as Scala and Rust<br>- Virtual Threads, Java's lightweight concurrency mode, inspired by goroutines<br>- Structured Concurrency for safer, more predictable parallel programming<br>- Records for concise and immutable data modelling, akin to Kotlin's data classes<br>- Foreign Function & Memory API as a modern, safer alternative to JNI, rivalling Rust’s FFI<br><br>If you’ve ever dismissed Java as too verbose or outdated, this session will change your mind. See how Java 25 isn’t just catching up; it’s redefining what modern Java can be.</p>
+                    <p>Virtual threads make it easier to handle many requests at once. But what happens when those requests all need the same few database connections, wait for the same lock, or keep running after a timeout?
+                      <br/><br/>
+                      In this live-coding session, we’ll start with a brief introduction to virtual threads, then work through three before-and-after experiments on plain JDK 25. We’ll watch requests pile up behind a busy dependency, see a shared lock force concurrent tasks to run one at a time, and discover why a caller giving up does not mean its task has stopped.
+                      <br/><br/>
+                      For each problem, we’ll make an explicit design decision: reject excess requests before they join a growing queue, keep independent slow operations outside locks, and connect timeouts to cancellation and cleanup. We’ll examine what each change improves and what it cannot guarantee, including why requesting cancellation is not the same as confirming that work has stopped.</p>
                   </div>
                 </div>
-                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('rahman')" title="Click for Abstract"><h2 class="text-white"><a href="#rahmanCard" class="text-primary d-block mb-3">Old Dog, New Tricks: The Java 25 Reinvention</a>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('rahman')" title="Click for Abstract"><h2 class="text-white"><a href="#rahmanCard" class="text-primary d-block mb-3">You Enabled Virtual Threads. Now What Breaks?</a></h2>
                 </div>
-                <span style="padding-left: 20px">Bazlur Rahman</span>
-                <p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=WKXm8gHLN28" target="_blank>">https://www.youtube.com/watch?v=WKXm8gHLN28</a></p>
+                <span style="padding-left: 20px">A N M Bazlur Rahman</span>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=vNcXSWUfJr4" target="_blank">https://www.youtube.com/watch?v=vNcXSWUfJr4</a></p>
+              </div>
+            </div>
+          </div>
+
+
+          <div id="pepperdineCard" class="row align-items-center border-bottom py-5" style="width: 100%;">
+            <div class="row align-items-center speaker">
+              <div class="col-md-3 text-white mb-3 mb-md-0" style="width: 300px;"><span class="h4" id="session28Time"></span></div>
+              <div class="col-lg-6">
+                <!-- The Modal -->
+                <div id="pepperdine" class="modal">
+                  <div class="modal-content">
+                    <h3 style="color: red;">Abstract</h3>
+                    <p>Learn to diagnose Java memory inefficiencies, reduce JVM heap usage, improve throughput and p99 latency, and lower infrastructure costs through practical code changes.</p>
+                    <br/>
+                    <p>Suffering from high p99s or other performance issues? If you're like other developers you're pointing your finger squarely at the database access or garbage collector. Yet, our research shows that nearly 60% of Java applications suffer from severe memory inefficiency—bloating their heaps by constantly snacking on empty calories.
+                      <br/><br/>
+                      The performance penalty for an overfed JVM can be sluggish throughput and it most certainly can be responsible for high p99s. The consequence is inflated cloud costs. The good news? Putting your application on a diet can reduce your JVM's hunger for memory. That can come with outsized improvements in throughput and a tightening of p99 scores. Applying (often relatively simple) code changes that address memory inefficiencies can drastically cut infrastructure costs.
+                      <br/><br/>
+                      This session acts as your manual for JVM weight management. You will learn how to identify if your app belongs to the infamous "60% club," diagnose the primary culprits driving up your footprint, and apply practical coding techniques to slim down your heap.
+                    </p>
+                  </div>
+                </div>
+                <div style="padding-left: 20px; width: 500px;" onclick="openAbstract('pepperdine')" title="Click for Abstract"><h2 class="text-white"><a href="#pepperdineCard" class="text-primary d-block mb-3">A Java Developers Guide on how to bloat your JVM</a></h2>
+                </div>
+                <span style="padding-left: 20px">Kirk Pepperdine</span>
+                <br/>
+                <span style="padding-left: 20px">Melissa McKay</span>
+                <br/><br/><p style="padding-left: 20px">Session URL: <a href="https://www.youtube.com/watch?v=y8z4vwhXajM" target="_blank>">https://www.youtube.com/watch?v=y8z4vwhXajM</a></p>
               </div>
             </div>
           </div>
